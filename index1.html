@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anadi Web Studio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { background: #f4f4f4; color: #333; }
+
+    /* ===== Header ===== */
+    header {
+      background-image: url('https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg');
+      background-size: cover;
+      background-position: center;
+      padding: 100px 20px;
+      text-align: center;
+      color: white;
+    }
+    header h1 { font-size: 3em; text-shadow: 2px 2px 6px #000; }
+    header p { font-size: 1.2em; margin-top: 10px; text-shadow: 1px 1px 4px #000; }
+
+    /* ===== Navigation ===== */
+    nav { background: #0d47a1; padding: 12px; text-align: center; }
+    nav a { color: white; margin: 0 15px; font-size: 1em; font-weight: bold; transition: 0.3s; }
+    nav a:hover { color: #ffeb3b; }
+
+    /* ===== Sections ===== */
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+    h2 { text-align: center; margin-bottom: 25px; color: #0d47a1; }
+
+    /* ===== Services ===== */
+    .services { display: flex; flex-wrap: wrap; justify-content: center; }
+    .service { background: white; padding: 20px; margin: 10px; border-radius: 8px; width: 260px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    .service h3 { color: #1565c0; margin-bottom: 10px; text-align: center; }
+
+    /* ===== Image Gallery ===== */
+    .gallery { display: flex; flex-wrap: wrap; justify-content: center; margin-top: 20px; }
+    .gallery img { width: 300px; height: 200px; object-fit: cover; margin: 10px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.2); transition: transform 0.3s; }
+    .gallery img:hover { transform: scale(1.05); }
+
+    /* ===== Contact Form ===== */
+    form { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    form input, form textarea { width: 100%; padding: 10px; margin-bottom: 15px; border-radius: 5px; border: 1px solid #ccc; }
+    form button { background: #0d47a1; color: white; padding: 12px; border: none; border-radius: 5px; cursor: pointer; }
+    form button:hover { background: #1565c0; }
+
+    /* ===== Footer ===== */
+    footer { background: #0d47a1; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+    footer p { margin: 5px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Anadi Web Studio</h1>
+  <p>Professional Websites Inspired by the Beauty of Gangotri & the Himalayas</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>At <strong>Anadi Web Studio</strong>, we combine professional web design, development, and SEO with inspiration from the serene Himalayas. Based in <strong>Mukhwa, Uttarakhand (Gangotri)</strong> and operating from <strong>Netala</strong>, our work reflects natural beauty and craftsmanship.</p>
+  <img src="https://images.pexels.com/photos/417173/pexels-photo-417173.jpeg" alt="Himalayas scenic" style="width:100%; border-radius:8px; margin-top:15px;">
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="service"><h3>Professional Websites</h3><p>Modern, responsive websites that help businesses grow.</p></div>
+    <div class="service"><h3>Website Development</h3><p>Custom solutions built for your unique needs.</p></div>
+    <div class="service"><h3>SEO Optimization</h3><p>Boost your visibility on search engines.</p></div>
+    <div class="service"><h3>Hosting & Support</h3><p>Reliable hosting, updates, and performance monitoring.</p></div>
+    <div class="service"><h3>Speed Optimization</h3><p>Fast-loading sites for better user experience.</p></div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Nature & Himalayan Inspiration</h2>
+  <div class="gallery">
+    <img src="https://images.pexels.com/photos/247599/pexels-photo-247599.jpeg" alt="Gangotri Mountains">
+    <img src="https://images.pexels.com/photos/417321/pexels-photo-417321.jpeg" alt="Himalayan river">
+    <img src="https://images.pexels.com/photos/355241/pexels-photo-355241.jpeg" alt="Snow peaks">
+    <img src="https://images.pexels.com/photos/414171/pexels-photo-414171.jpeg" alt="Village in Himalayas">
+    <img src="https://images.pexels.com/photos/414171/pexels-photo-414171.jpeg" alt="Mukhwa village scenic">
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <input type="text" id="subject" placeholder="Subject" required>
+    <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <p style="text-align:center; margin-top:20px;">Email: <a href="mailto:anadiwebstudio@gmail.com">anadiwebstudio@gmail.com</a></p>
+  <p style="text-align:center;">Location: Netala, Mukhwa, Gangotri, Uttarakhand</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Anadi Web Studio</p>
+  <p>Website inspired by the natural beauty of the Himalayas</p>
+</footer>
+
+<script>
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert("Thank you! Your message has been sent.");
+    this.reset();
+  });
+</script>
+
+</body>
+</html>
